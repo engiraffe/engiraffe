@@ -15,9 +15,9 @@ Focused on equipment reliability, process optimization, and reproducible enginee
 ### Selected Work
 | Repository | Domain | Description |
 | :--- | :--- | :--- |
-| **[KAMP-2026](https://github.com/engiraffe/KAMP-2026)** | Manufacturing | 2026 The 6th K-AI Manufacturing Data Analysis Competition — [여기에 대상 공정/모델/성과 한 줄 추가] |
-| **[ARC-Decision-Analytics-Engine-Arcturus](https://github.com/engiraffe/ARC-Decision-Analytics-Engine-Arcturus)** | Decision Engine | [여기에 어떤 의사결정/공정 문제를 풀었는지 추가] |
-| **[SemINU-Public](https://github.com/engiraffe/SemINU-Public)** | Job / Process Analysis | 직무분석경진대회 — [여기에 분석한 직무/핵심 인사이트 추가] |
+| **[KAMP-2026](https://github.com/engiraffe/KAMP-2026)** | Manufacturing | 2026 The 6th K-AI Manufacturing Data Analysis Competition — [시계열 분석 및 이상탐지 분석] |
+| **[ARC-Decision-Analytics-Engine-Arcturus](https://github.com/engiraffe/ARC-Decision-Analytics-Engine-Arcturus)** | Decision Engine | [데이터 분석을 위한 기본적 의사결정 시스템] |
+| **[SemINU-Public](https://github.com/engiraffe/SemINU-Public)** | Job / Process Analysis | 직무분석경진대회 — [반도체 공정 데이터 분석] |
 
 ### Stack
 ![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white)

@@ -15,8 +15,8 @@ No fluff — focused on measurable performance, validation rigor, and deployment
 | Repository | Domain | Description |
 | :--- | :--- | :--- |
 | **[KAMP-2026](https://github.com/engiraffe/KAMP-2026)** | Manufacturing | 2026 The 6th K-AI Manufacturing Data Analysis Competition (General / Students Track) |
-| **[ARC-Decision-Analytics-Engine-Arcturus](https://github.com/engiraffe/ARC-Decision-Analytics-Engine-Arcturus)** | Decision Engine | [여기에 프로젝트 한 줄 설명 입력] |
-| **[SemINU-Public](https://github.com/engiraffe/SemINU-Public)** | Analysis | Job Analysis Competition (직무분석경진대회) [여기에 역할/결과 입력] |
+| **[ARC-Decision-Analytics-Engine-Arcturus](https://github.com/engiraffe/ARC-Decision-Analytics-Engine-Arcturus)** | Decision Engine | [ ] |
+| **[SemINU-Public](https://github.com/engiraffe/SemINU-Public)** | Analysis | Job Analysis Competition (직무분석경진대회) [ ] |
 
 ### Stack
 ![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white)

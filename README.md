@@ -13,14 +13,17 @@ Focused on equipment reliability, process optimization, and reproducible enginee
 - **Fab Infrastructure & Operations** — Data-driven efficiency analysis for manufacturing facilities and utilities
 
 ### Selected Work
-| Repository | Domain | Description |
-| :--- | :--- | :--- |
-| **[KAMP-2026](https://github.com/engiraffe/KAMP-2026)** | Manufacturing | 2026 The 6th K-AI Manufacturing Data Analysis Competition — [시계열 분석 및 이상탐지 분석] |
-| **[SemINU-bosch-etch-analysis](https://github.com/engiraffe/SemINU-bosch-etch-analysis.git)** | Job / Process Analysis | 직무분석경진대회 — [반도체 공정기술 직무 분석 및 보쉬 식각 데이터 분석] |
+| Project | Period | Role | Result |
+| :--- | :--- | :--- | :--- |
+| **[SemINU · Bosch Etch Analysis](https://github.com/engiraffe/SemINU-bosch-etch-analysis)**<br>직무분석경진대회 | 2026.12 | 팀장 · 데이터 분석 | 웨이퍼 88장 중 21장이 평균 0.355 μm 얕은 원인을 점화 실패에 따른 식각 시간 부족(약 3.2초)으로 분석 |
+| **[KAMP-2026 · Press Anomaly Detection](https://github.com/engiraffe/KAMP-2026)**<br>제6회 K-인공지능 제조데이터 분석 경진대회 | 2026.10 | 탐색 분석 · 특징 선정 · 오류 분석 | 전류·진동으로 프레스 이상을 탐지해 기본 방식보다 F1 0.762 → 0.981, 오경보 19 → 5건 (팀 결과) |
 
 ### Stack
 ![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-181717?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-181717?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-181717?style=flat-square&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-181717?style=flat-square)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-181717?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=white)
 

@@ -16,7 +16,7 @@ Focused on equipment reliability, process optimization, and reproducible enginee
 | Repository | Domain | Description |
 | :--- | :--- | :--- |
 | **[KAMP-2026](https://github.com/engiraffe/KAMP-2026)** | Manufacturing | 2026 The 6th K-AI Manufacturing Data Analysis Competition — [시계열 분석 및 이상탐지 분석] |
-| **[SemINU-Public](https://github.com/engiraffe/SemINU-Public)** | Job / Process Analysis | 직무분석경진대회 — [반도체 공정 데이터 분석] |
+| **[SemINU-bosch-etch-analysis]([https://github.com/engiraffe/SemINU-Public](https://github.com/engiraffe/SemINU-bosch-etch-analysis.git))** | Job / Process Analysis | 직무분석경진대회 — [반도체 공정기술 직무 분석 및 보쉬 식각 데이터 분석] |
 
 ### Stack
 ![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white)

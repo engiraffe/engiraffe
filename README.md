@@ -17,7 +17,7 @@ Focused on equipment reliability, process optimization, and reproducible enginee
 | :--- | :--- | :--- | :--- |
 | **[KAMP-2026](https://github.com/engiraffe/KAMP-2026)**<br>제6회 K-인공지능 제조데이터 분석 경진대회 | 2026.09.21 – 10.08 | 탐색 분석 · 특징 선정 · 오류 분석 | 전류·진동으로 프레스 이상을 탐지해 기본 방식보다 F1 0.762 → 0.981, 오경보 19 → 5건 (팀 결과) |
 | **[SemINU · Bosch Etch Analysis](https://github.com/engiraffe/SemINU-bosch-etch-analysis)**<br>직무분석경진대회 | 2026.12.05 – 12.30 | 팀장 · 데이터 분석 | 웨이퍼 88장 중 21장이 평균 0.355 μm 얕은 원인을 점화 실패에 따른 식각 시간 부족(약 3.2초)으로 분석 |
-| **[SemINU · Bosch Etch Analysis](https://github.com/engiraffe/SemINU-bosch-etch-analysis)**<br>램리서치9600 식각 분석 | 2027.01.02 – XX.XX | 데이터 분석 | 공개 데이터 자체 분석 |
+| **[LAM9600-Analysis](https://github.com/engiraffe/LAM9600-TCP-Metal-Etch-System-Analysis.git)**<br>램리서치9600 식각 분석 | 2027.01.02 – XX.XX | 데이터 분석 | 공개 데이터 자체 분석 |
 
 ### Stack
 ![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white)
